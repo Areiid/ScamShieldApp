@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">ScamShield</string>
+
+    <string name="home_title">ScamShield</string>
+    <string name="home_subtitle">Protect Yourself From Scams</string>
+
+    <string name="scan_content">Scan Content</string>
+    <string name="scan_history">Scan History</string>
+    <string name="safety_tips">Safety Tips</string>
+    <string name="report_scam">Report a Scam</string>
+
+    <string name="scan_title">Scan Content</string>
+    <string name="scan_description">Enter a suspicious message, email, or link below.</string>
+    <string name="scan_hint">Paste suspicious content here...</string>
+    <string name="scan_button">Scan for Scams</string>
+
+    <string name="result_title">Scan Result</string>
+    <string name="risk_level">Risk Level</string>
+    <string name="high_risk">HIGH RISK</string>
+    <string name="result_message">This content contains signs commonly associated with scams.</string>
+    <string name="scan_another">Scan Another</string>
+
+    <string name="history_title">Scan History</string>
+    <string name="history_item_one">Suspicious prize message</string>
+    <string name="history_item_two">Bank account warning</string>
+    <string name="history_item_three">Unknown shopping link</string>
+
+    <string name="tips_title">Scam Safety Tips</string>
+    <string name="tip_one">Never send money to an unknown person.</string>
+    <string name="tip_two">Check links before opening them.</string>
+    <string name="tip_three">Never share passwords or security codes.</string>
+    <string name="tip_four">Be cautious of urgent payment requests.</string>
+
+    <string name="report_title">Report a Scam</string>
+    <string name="report_description">Tell us about suspicious activity.</string>
+    <string name="scam_type_hint">Type of scam</string>
+    <string name="scam_details_hint">Describe what happened...</string>
+    <string name="contact_hint">Email or phone number involved</string>
+    <string name="submit_report">Submit Report</string>
+    <string name="content_required">Enter or paste some content to scan.</string>
+    <string name="unavailable_result">A result could not be generated.</string>
+    <string name="no_scan_history">No scans yet. Scan suspicious content to see it here.</string>
+    <string name="scam_type_required">Enter the type of scam.</string>
+    <string name="details_required">Describe what happened.</string>
+    <string name="report_saved">Report saved on this device. Contact local authorities if money or personal information was lost.</string>
+</resources>

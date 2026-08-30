@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tips_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F4F8FB">
+
+    <TextView
+        android:id="@+id/txtTipsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tips_title"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#123A5A" />
+
+    <TextView
+        android:id="@+id/txtTipOne"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="@string/tip_one"
+        android:textSize="18sp"
+        android:drawablePadding="8dp" />
+
+    <TextView
+        android:id="@+id/txtTipTwo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/tip_two"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtTipThree"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/tip_three"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtTipFour"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/tip_four"
+        android:textSize="18sp" />
+
+</LinearLayout>
